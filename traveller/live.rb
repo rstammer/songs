@@ -15,7 +15,7 @@
 #
 #   bin/play -e 'set :stage_loop, true'
 
-# Traveller — mcblinded
+# Traveller — blackminded
 #
 # Arranged from rubostage. Key C, 120 BPM.
 # Form: Verse – Verse – Verse – Verse – Chorus 1 – Chorus 1 – Chorus 2 – Chorus 2 – Chorus 3 – Chorus 4.
