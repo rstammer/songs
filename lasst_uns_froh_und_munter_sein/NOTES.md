@@ -1,7 +1,7 @@
 <!-- Exported from robostage. The next export overwrites this file; to work on it by hand, take this line out first. -->
 # Lasst uns froh und munter sein
 
-Eigener Song, in robostage geschrieben.
+Song von **Traditional**. Akkorde und Arrangement sind in robostage von Hand geschrieben. Der Songtext liegt bewusst nicht im Repo.
 
 ## Eckdaten
 
