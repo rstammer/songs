@@ -168,7 +168,7 @@ set :stage_seen, (get[:stage_cmd] || [0])[0]
 end
 
 # Offbeat eighths (step 2 of every beat) come late by the section's swing.
-# Crash and fill mark sixteen-beat phrases: a short section that comes
+# Crash and fill mark four-bar phrases: a short section that comes
 # round again in a row runs on through them instead of starting over.
 live_loop :drums do
   cued = sync(:section)
