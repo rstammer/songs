@@ -30,7 +30,6 @@ I like to play.
 | [Smells Like Teen Spirit](smells_like_teen_spirit/NOTES.md) | Nirvana | Fm | 117 |
 | [Something in the Way](something_in_the_way/NOTES.md) | Nirvana | F#m | 105 |
 | [Starlight](starlight/NOTES.md) | Muse | B | 122 |
-| [Wind of Change](wind_of_change/NOTES.md) | Scorpions | F | 76 |
 | [Wonderwall](wonderwall/NOTES.md) | Oasis | F#m | 87 |
 
 ## What is in a folder
