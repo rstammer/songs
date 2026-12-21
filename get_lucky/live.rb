@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/get_lucky/live.rb
@@ -17,7 +17,7 @@
 
 # Get Lucky — Daft Punk feat. Pharrell Williams & Nile Rodgers
 #
-# Arranged from rubostage. Key F#m, 116 BPM.
+# Arranged from robostage. Key F#m, 116 BPM.
 # Form: Intro – Verse – Pre-Chorus – Chorus – Verse – Pre-Chorus – Chorus – Bridge – Pre-Chorus – Chorus – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/nothing_else_matters/live.rb
@@ -17,7 +17,7 @@
 
 # Nothing Else Matters — Metallica
 #
-# Arranged from rubostage. Key Em, 92 BPM.
+# Arranged from robostage. Key Em, 92 BPM.
 # Form: Intro – Verse – Verse – Chorus – Verse – Verse – Chorus – Bridge – Chorus – Solo – Verse – Verse – Chorus – Bridge – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

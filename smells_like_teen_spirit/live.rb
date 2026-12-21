@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/smells_like_teen_spirit/live.rb
@@ -17,7 +17,7 @@
 
 # Smells Like Teen Spirit — Nirvana
 #
-# Arranged from rubostage. Key Fm, 117 BPM.
+# Arranged from robostage. Key Fm, 117 BPM.
 # Form: Intro – Verse – Pre-Chorus – Chorus – Post-Chorus – Verse – Pre-Chorus – Chorus – Post-Chorus – Solo – Verse – Pre-Chorus – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

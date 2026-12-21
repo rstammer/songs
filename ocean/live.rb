@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/ocean/live.rb
@@ -17,7 +17,7 @@
 
 # ocean — blackminded
 #
-# Arranged from rubostage. Key Am, 130 BPM.
+# Arranged from robostage. Key Am, 130 BPM.
 # Form: Grundgroove – Grundgroove – Variation – Grundgroove – Variation – Grundgroove – Variation – Variation.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

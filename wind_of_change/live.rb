@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/wind_of_change/live.rb
@@ -17,7 +17,7 @@
 
 # Wind of Change — Scorpions
 #
-# Arranged from rubostage. Key F, 76 BPM.
+# Arranged from robostage. Key F, 76 BPM.
 # Form: Intro – Verse – Chorus – Verse – Chorus – Bridge – Solo – Chorus – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

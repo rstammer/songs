@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/ich_mit_brille/live.rb
@@ -17,7 +17,7 @@
 
 # Ich mit Brille — Nichtseattle
 #
-# Arranged from rubostage. Key G, 120 BPM.
+# Arranged from robostage. Key G, 120 BPM.
 # Form: Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse – Verse.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/fwd_fwd/live.rb
@@ -17,7 +17,7 @@
 
 # fwd, fwd! — blackminded
 #
-# Arranged from rubostage. Key Em, 140 BPM.
+# Arranged from robostage. Key Em, 140 BPM.
 # Form: Verse.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

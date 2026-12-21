@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/ding_dong_merrily_on_high/live.rb
@@ -17,7 +17,7 @@
 
 # Ding Dong! Merrily on High — Traditional
 #
-# A groove from rubostage. Key G, 120 BPM.
+# A groove from robostage. Key G, 120 BPM.
 # Form: Strophe – Refrain – Refrain – Strophe – Refrain – Refrain – Strophe – Refrain – Refrain.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

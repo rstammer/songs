@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/we_wish_you_a_merry_christmas/live.rb
@@ -17,7 +17,7 @@
 
 # We Wish You a Merry Christmas — Traditional
 #
-# Arranged from rubostage. Key G, 120 BPM.
+# Arranged from robostage. Key G, 120 BPM.
 # Form: Strophe – Refrain – Strophe – Refrain – Strophe – Refrain – Strophe.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

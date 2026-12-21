@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/otherside/live.rb
@@ -17,7 +17,7 @@
 
 # Otherside — Red Hot Chili Peppers
 #
-# A groove from rubostage. Key Am, 123 BPM.
+# A groove from robostage. Key Am, 123 BPM.
 # Form: Intro – Verse – Chorus – Verse – Chorus – Bridge – Verse – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

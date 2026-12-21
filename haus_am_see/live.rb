@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/haus_am_see/live.rb
@@ -17,7 +17,7 @@
 
 # Haus am See — Peter Fox
 #
-# Arranged from rubostage. Key Gm, 82 BPM.
+# Arranged from robostage. Key Gm, 82 BPM.
 # Form: Intro – Verse – Pre-Chorus – Chorus – Verse – Pre-Chorus – Chorus – Bridge – Chorus – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

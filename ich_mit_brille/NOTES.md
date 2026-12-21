@@ -1,7 +1,7 @@
-<!-- Exported from rubostage. The next export overwrites this file; to work on it by hand, take this line out first. -->
+<!-- Exported from robostage. The next export overwrites this file; to work on it by hand, take this line out first. -->
 # Ich mit Brille
 
-Song von **Nichtseattle**. Akkorde und Arrangement sind in rubostage von Hand geschrieben. Der Songtext liegt bewusst nicht im Repo.
+Song von **Nichtseattle**. Akkorde und Arrangement sind in robostage von Hand geschrieben. Der Songtext liegt bewusst nicht im Repo.
 
 ## Eckdaten
 

@@ -1,8 +1,8 @@
 # songs
 
-My repertoire for making music with [rubostage](https://github.com/rstammer/rubostage).
+My repertoire for making music with [robostage](https://github.com/rstammer/robostage).
 
-rubostage turns a song into a backing band: [Sonic Pi](https://sonic-pi.net)
+robostage turns a song into a backing band: [Sonic Pi](https://sonic-pi.net)
 plays drums, bass and keys, a lead sheet follows along chord by chord, and I
 sing and play guitar on top. This repo is where those songs live, one folder
 each, so they are versioned, play without the app and grow over time into the
@@ -47,10 +47,10 @@ transcription.
 
 ## Playing a song
 
-With Sonic Pi 5 running and a checkout of rubostage next to this repo:
+With Sonic Pi 5 running and a checkout of robostage next to this repo:
 
 ```bash
-cd rubostage
+cd robostage
 bin/play ../songs/ocean/live.rb
 bin/play --stop
 ```
@@ -60,8 +60,8 @@ on, jumping and ending are at the top of each `live.rb`.
 
 ## How the songs get here
 
-rubostage writes them. Every time a song changes in its editor, the app
+robostage writes them. Every time a song changes in its editor, the app
 rewrites that song's folder here, and I commit when a version is worth
-keeping. Files that start with the line `Exported from rubostage` belong to
+keeping. Files that start with the line `Exported from robostage` belong to
 the app and are overwritten by the next export. Take that line out and the
-file is yours: rubostage will not touch it again.
+file is yours: robostage will not touch it again.

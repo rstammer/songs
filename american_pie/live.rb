@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/american_pie/live.rb
@@ -17,7 +17,7 @@
 
 # American Pie — Don McLean
 #
-# Arranged from rubostage. Key G, 138 BPM.
+# Arranged from robostage. Key G, 138 BPM.
 # Form: Intro – Chorus – Verse – Chorus – Verse – Chorus – Verse – Chorus – Verse – Chorus – Verse – Chorus – Outro.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

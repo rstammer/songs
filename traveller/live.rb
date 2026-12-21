@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/traveller/live.rb
@@ -17,7 +17,7 @@
 
 # Traveller — blackminded
 #
-# Arranged from rubostage. Key C, 120 BPM.
+# Arranged from robostage. Key C, 120 BPM.
 # Form: Verse – Verse – Verse – Verse – Chorus 1 – Chorus 1 – Chorus 2 – Chorus 2 – Chorus 3 – Chorus 4.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit

@@ -1,4 +1,4 @@
-# Exported from rubostage. The next export overwrites this file;
+# Exported from robostage. The next export overwrites this file;
 # to work on it by hand, take this line out first.
 #
 #   bin/play songs/lasst_uns_froh_und_munter_sein/live.rb
@@ -17,7 +17,7 @@
 
 # Lasst uns froh und munter sein — Traditional
 #
-# Arranged from rubostage. Key D, 128 BPM.
+# Arranged from robostage. Key D, 128 BPM.
 # Form: Strophe – Refrain – Strophe – Refrain – Strophe – Refrain – Strophe – Refrain – Strophe – Refrain.
 #
 # use_bpm sits above the live_loops: it is thread-local, and loops inherit
